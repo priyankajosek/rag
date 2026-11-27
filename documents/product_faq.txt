@@ -1,0 +1,7 @@
+The main Zentrix product is the FieldPulse sensor. FieldPulse measures soil moisture, air temperature, humidity and rainfall every 10 minutes. It runs on a solar panel and a backup battery that lasts 21 days without sun.
+
+FieldPulse connects over LoRaWAN and has a range of up to 8 kilometres in open fields. Data is shown in the FieldPulse mobile app, which is available for Android and iOS.
+
+A single FieldPulse sensor costs 149 euros. Farms that buy 10 or more sensors get a 15 percent discount. Every sensor comes with a 3 year warranty. If a sensor breaks within the warranty period, Zentrix sends a replacement within 5 working days.
+
+The FieldPulse app can send frost alerts when the air temperature is predicted to drop below 2 degrees Celsius.
